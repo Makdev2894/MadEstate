@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAD Estate Advisors - Premium Real Estate in Bengaluru</title>
+    <meta name="description" content="MAD Estate Advisors - Your trusted partner for premium real estate in Bengaluru. Working with top builders like Prestige, Sobha, Embassy, and Assetz.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons (development script for static site) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <span class="logo-accent">MAD</span> Estate Advisors
+            </a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#builders" class="nav-link">Our Partners</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#contact" class="nav-link btn-primary">Contact Us</a></li>
+                </ul>
+            </nav>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-overlay"></div>
+            <div class="container hero-content">
+                <h1 class="hero-title">Find Your Dream Home in <span class="text-gradient">Bengaluru</span></h1>
+                <p class="hero-subtitle">Exclusive access to premium properties from India's top builders.</p>
+                
+                <div class="search-box">
+                    <div class="search-tabs">
+                        <button class="search-tab active">Buy</button>
+                        <button class="search-tab">Rent</button>
+                        <button class="search-tab">Commercial</button>
+                    </div>
+                    <form class="search-form" onsubmit="event.preventDefault();">
+                        <div class="input-group">
+                            <i data-lucide="map-pin"></i>
+                            <input type="text" placeholder="Search Location (e.g., Whitefield, Koramangala)" required>
+                        </div>
+                        <div class="input-group">
+                            <i data-lucide="home"></i>
+                            <select>
+                                <option value="" disabled selected>Property Type</option>
+                                <option value="apartment">Apartment</option>
+                                <option value="villa">Villa</option>
+                                <option value="plot">Plot</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="search-btn">Search Properties</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section id="builders" class="section builders-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Trusted By The Best</h2>
+                    <p class="section-desc">We collaborate with the most reputed developers to bring you quality homes.</p>
+                </div>
+                <div class="builders-grid">
+                    <!-- Builder Cards -->
+                    <div class="builder-card">
+                        <div class="builder-logo">Prestige</div>
+                        <p>Prestige Group</p>
+                    </div>
+                    <div class="builder-card">
+                        <div class="builder-logo">Sobha</div>
+                        <p>Sobha Limited</p>
+                    </div>
+                    <div class="builder-card">
+                        <div class="builder-logo">Embassy</div>
+                        <p>Embassy Group</p>
+                    </div>
+                    <div class="builder-card">
+                        <div class="builder-logo">Assetz</div>
+                        <p>Assetz Property</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="featured" class="section featured-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Featured Collections</h2>
+                    <p class="section-desc">Handpicked premium properties for you.</p>
+                </div>
+                <div class="property-grid">
+                    <!-- Property 1 -->
+                    <div class="property-card">
+                        <div class="property-image placeholder-img"></div>
+                        <div class="property-details">
+                            <h3>Prestige Shantiniketan</h3>
+                            <p class="location"><i data-lucide="map-pin"></i> Whitefield, Bengaluru</p>
+                            <div class="property-meta">
+                                <span>3 BHK</span>
+                                <span>1800 Sq. Ft.</span>
+                            </div>
+                            <div class="property-price">₹ 2.5 Cr</div>
+                            <button class="btn-outline">View Details</button>
+                        </div>
+                    </div>
+                    <!-- Property 2 -->
+                    <div class="property-card">
+                        <div class="property-image placeholder-img"></div>
+                        <div class="property-details">
+                            <h3>Sobha Dream Acres</h3>
+                            <p class="location"><i data-lucide="map-pin"></i> Panathur, Bengaluru</p>
+                            <div class="property-meta">
+                                <span>2 BHK</span>
+                                <span>1200 Sq. Ft.</span>
+                            </div>
+                            <div class="property-price">₹ 1.2 Cr</div>
+                            <button class="btn-outline">View Details</button>
+                        </div>
+                    </div>
+                    <!-- Property 3 -->
+                    <div class="property-card">
+                        <div class="property-image placeholder-img"></div>
+                        <div class="property-details">
+                            <h3>Embassy Lake Terraces</h3>
+                            <p class="location"><i data-lucide="map-pin"></i> Hebbal, Bengaluru</p>
+                            <div class="property-meta">
+                                <span>4 BHK</span>
+                                <span>3500 Sq. Ft.</span>
+                            </div>
+                            <div class="property-price">₹ 5.8 Cr</div>
+                            <button class="btn-outline">View Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section contact-section">
+            <div class="container contact-container">
+                <div class="contact-info">
+                    <h2>Get In Touch</h2>
+                    <p>Ready to find your dream home? Our advisors are here to help.</p>
+                    <ul class="contact-list">
+                        <li><i data-lucide="phone"></i> +91 98765 43210</li>
+                        <li><i data-lucide="mail"></i> advisor@madestate.com</li>
+                        <li><i data-lucide="map-pin"></i> Indiranagar, Bengaluru, KA 560038</li>
+                    </ul>
+                </div>
+                <form class="contact-form">
+                    <h3>Request Callback</h3>
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="tel" placeholder="Phone Number" required>
+                    <input type="email" placeholder="Email Address">
+                    <textarea placeholder="I am interested in..." rows="4"></textarea>
+                    <button type="submit" class="btn-primary full-width">Submit Request</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h4><span class="logo-accent">MAD</span> Estate Advisors</h4>
+                <p>&copy; 2025 MAD Estate Advisors. All rights reserved.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
